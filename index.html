@@ -10,6 +10,12 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <style>
+      .game-link { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+      @media (min-width: 781px) and (max-width: 960px) {
+        .main-nav { margin-left: 0; gap: 16px; }
+      }
+    </style>
     <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.js"></script>
   </head>
   <body>
@@ -22,6 +28,7 @@
         <nav class="main-nav" aria-label="主导航">
           <a class="nav-link active" href="#top">主页</a>
           <a class="nav-link" href="pass/">电子通行证</a>
+          <a class="nav-link game-link" href="https://100game.1ogic.cn/" rel="nofollow noreferrer" aria-label="开往樱木小屋（需要登录）">开往樱木小屋 <i data-lucide="lock-keyhole" width="13" height="13" aria-hidden="true"></i></a>
           <a class="nav-link" href="#about">关于我</a>
           <a class="nav-link" href="#notes">动态</a>
         </nav>
